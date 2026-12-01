@@ -1,0 +1,104 @@
+Block bootstrap, G = 40 blocks, B = 1000 draws. log y_i relative to the EU, 2023 (and 2000: columns ending in 2000)
+
+Estimate and standard error of sd and Moran's I
+       data base M0 base M1 base M2  s M0  s M1  s M2  n M0  n M1  n M2  A M0
+sd    0.287   0.222   0.320   0.173 0.224 0.324 0.177 0.227 0.333 0.175 0.072
+moran 0.578   0.500   0.503   0.588 0.457 0.469 0.540 0.498 0.507 0.586 0.373
+sd    0.031   0.026   0.034   0.024 0.024 0.031 0.023 0.027 0.036 0.025 0.010
+moran 0.106   0.103   0.097   0.094 0.106 0.099 0.098 0.105 0.097 0.097 0.098
+       A M1  A M2  h M0  h M1  h M2 all M0 all M1 all M2 data 2000 base M0 2000
+sd    0.166 0.076 0.225 0.299 0.182  0.037  0.082  0.022     0.406        0.406
+moran 0.497 0.303 0.504 0.512 0.529  0.602  0.604  0.431     0.795        0.795
+sd    0.029 0.004 0.027 0.033 0.027  0.004  0.010  0.002     0.045        0.045
+moran 0.062 0.077 0.100 0.091 0.116  0.067  0.061  0.076     0.061        0.061
+      base M1 2000 base M2 2000 s M0 2000 s M1 2000 s M2 2000 n M0 2000
+sd           0.406        0.406     0.406     0.406     0.406     0.406
+moran        0.795        0.795     0.795     0.795     0.795     0.795
+sd           0.045        0.045     0.045     0.045     0.045     0.045
+moran        0.061        0.061     0.061     0.061     0.061     0.061
+      n M1 2000 n M2 2000 A M0 2000 A M1 2000 A M2 2000 h M0 2000 h M1 2000
+sd        0.406     0.406     0.333     0.333     0.333     0.379     0.379
+moran     0.795     0.795     0.636     0.636     0.636     0.781     0.781
+sd        0.045     0.045     0.035     0.035     0.035     0.044     0.044
+moran     0.061     0.061     0.057     0.057     0.057     0.068     0.068
+      h M2 2000 all M0 2000 all M1 2000 all M2 2000
+sd        0.379       0.257       0.257       0.257
+moran     0.781       0.622       0.622       0.622
+sd        0.044       0.028       0.028       0.028
+moran     0.068       0.060       0.060       0.060
+
+Tests (p_pct: share of draws of opposite sign, times 2; p_basic: the corrected p-value)
+  run model            what  stat      est      se        lo        hi p_pct
+    s    M0  run minus base    sd  0.00246 0.00434 -0.005200  0.012343 0.478
+    s    M0  run minus base moran -0.04270 0.02662 -0.114539 -0.006184 0.030
+    s    M1  run minus base    sd  0.00353 0.00655 -0.009153  0.018226 0.524
+    s    M1  run minus base moran -0.03386 0.02429 -0.093360  0.003686 0.072
+    s    M2  run minus base    sd  0.00356 0.00287 -0.001097  0.010386 0.146
+    s    M2  run minus base moran -0.04760 0.02756 -0.111145 -0.005172 0.026
+    n    M0  run minus base    sd  0.00569 0.00124  0.003288  0.007941 0.000
+    n    M0  run minus base moran -0.00187 0.00635 -0.019434  0.005674 0.454
+    n    M1  run minus base    sd  0.01268 0.00280  0.007739  0.018218 0.000
+    n    M1  run minus base moran  0.00389 0.00661 -0.014311  0.012730 0.910
+    n    M2  run minus base    sd  0.00185 0.00109 -0.000325  0.003916 0.106
+    n    M2  run minus base moran -0.00152 0.00610 -0.020416  0.003339 0.312
+    A    M0  run minus base    sd -0.14942 0.02669 -0.199764 -0.097569 0.000
+    A    M0  run minus base moran -0.12755 0.13548 -0.454519  0.101122 0.166
+    A    M1  run minus base    sd -0.15382 0.04353 -0.232592 -0.065919 0.000
+    A    M1  run minus base moran -0.00553 0.10846 -0.233134  0.194811 0.818
+    A    M2  run minus base    sd -0.09686 0.02449 -0.145236 -0.047658 0.000
+    A    M2  run minus base moran -0.28482 0.12116 -0.564501 -0.097923 0.010
+    h    M0  run minus base    sd  0.00382 0.00298 -0.002025  0.009702 0.242
+    h    M0  run minus base moran  0.00368 0.01613 -0.010975  0.053873 0.394
+    h    M1  run minus base    sd -0.02079 0.00743 -0.033959 -0.006034 0.010
+    h    M1  run minus base moran  0.00925 0.03579 -0.030742  0.114485 0.390
+    h    M2  run minus base    sd  0.00899 0.00676 -0.005385  0.021390 0.220
+    h    M2  run minus base moran -0.05884 0.04676 -0.177215 -0.000333 0.046
+  all    M0  run minus base    sd -0.18456 0.02559 -0.232555 -0.133517 0.000
+  all    M0  run minus base moran  0.10176 0.12426 -0.201106  0.284634 0.702
+  all    M1  run minus base    sd -0.23822 0.03395 -0.303098 -0.171724 0.000
+  all    M1  run minus base moran  0.10116 0.11423 -0.152463  0.292371 0.548
+  all    M2  run minus base    sd -0.15114 0.02366 -0.198589 -0.103283 0.000
+  all    M2  run minus base moran -0.15650 0.12937 -0.467645  0.041359 0.086
+ base    M0 base minus data    sd -0.06531 0.01522 -0.090804 -0.033271 0.000
+ base    M0 base minus data moran -0.07822 0.08076 -0.204326  0.110790 0.466
+ base    M1 base minus data    sd  0.03316 0.01510  0.002805  0.060754 0.030
+ base    M1 base minus data moran -0.07555 0.06079 -0.194816  0.048978 0.190
+ base    M2 base minus data    sd -0.11384 0.01758 -0.145427 -0.075550 0.000
+ base    M2 base minus data moran  0.00921 0.10334 -0.133173  0.275812 0.690
+ p_basic       class
+   0.652         not
+   0.288  borderline
+   0.642         not
+   0.370         not
+   0.274         not
+   0.174  borderline
+   0.000 significant
+   0.966         not
+   0.000 significant
+   0.232         not
+   0.076         not
+   0.818         not
+   0.000 significant
+   0.570         not
+   0.000 significant
+   0.894         not
+   0.000 significant
+   0.046 significant
+   0.170         not
+   0.884         not
+   0.000 significant
+   0.860         not
+   0.158         not
+   0.220  borderline
+   0.000 significant
+   0.196         not
+   0.000 significant
+   0.214         not
+   0.000 significant
+   0.466         not
+   0.000 significant
+   0.188         not
+   0.018 significant
+   0.212         not
+   0.000 significant
+   0.834         not
