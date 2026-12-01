@@ -1,0 +1,9 @@
+# Saved simulations: the cache of the scripts, written again when a script runs
+*.rds
+# The data of Chapter 6 are kept
+!cap6/real/data/*.rds
+
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
