@@ -1,0 +1,86 @@
+Forecast 2024-2040, auto.arima() of the package forecast, series 2000-2023
+
+s_i (models on logit s) - models chosen (number of regions):
+
+                   ARIMA(0,1,0) ARIMA(1,0,0) with non-zero mean 
+                            103                              62 
+ARIMA(0,0,1) with non-zero mean                    ARIMA(0,1,1) 
+                             20                              12 
+ARIMA(2,0,0) with non-zero mean ARIMA(0,0,0) with non-zero mean 
+                             11                               8 
+ARIMA(1,0,1) with non-zero mean                    ARIMA(1,1,0) 
+                              5                               4 
+                   ARIMA(0,2,1) ARIMA(3,0,0) with non-zero mean 
+                              3                               2 
+ARIMA(0,0,2) with non-zero mean         ARIMA(0,1,0) with drift 
+                              1                               1 
+        ARIMA(0,1,1) with drift     ARIMA(3,0,1) with zero mean 
+                              1                               1 
+range 2023 (data): 0.13 0.4879  range 2040 (forecast): 0.1248 0.6219 
+mean 2000-2023: 0.2486  mean 2024-2040: 0.2497 
+
+n_i - models chosen (number of regions):
+
+                   ARIMA(0,1,0)         ARIMA(0,1,0) with drift 
+                             77                              36 
+        ARIMA(1,1,0) with drift                    ARIMA(1,1,0) 
+                             28                              16 
+ARIMA(1,0,0) with non-zero mean     ARIMA(1,0,0) with zero mean 
+                             13                              10 
+        ARIMA(0,1,1) with drift                    ARIMA(2,2,0) 
+                              9                               9 
+                   ARIMA(0,2,1)                    ARIMA(0,2,2) 
+                              7                               6 
+                   ARIMA(1,2,0) ARIMA(0,0,1) with non-zero mean 
+                              5                               4 
+                   ARIMA(0,1,1)                    ARIMA(1,2,1) 
+                              4                               3 
+ARIMA(2,0,0) with non-zero mean         ARIMA(2,1,0) with drift 
+                              2                               2 
+        ARIMA(0,1,2) with drift     ARIMA(2,0,0) with zero mean 
+                              1                               1 
+                   ARIMA(3,2,0) 
+                              1 
+range 2023 (data): -0.0122 0.0061  range 2040 (forecast): -0.0188 0.0061 
+mean 2000-2023: -0.001  mean 2024-2040: -0.0041 
+
+log A_i - models chosen (number of regions):
+
+                   ARIMA(0,1,0)         ARIMA(0,1,0) with drift 
+                             99                              67 
+ARIMA(1,0,0) with non-zero mean ARIMA(0,0,1) with non-zero mean 
+                             21                              17 
+                   ARIMA(0,2,1)         ARIMA(0,1,1) with drift 
+                              8                               6 
+ARIMA(0,0,0) with non-zero mean         ARIMA(1,1,0) with drift 
+                              5                               4 
+    ARIMA(1,0,0) with zero mean ARIMA(1,0,1) with non-zero mean 
+                              2                               1 
+                   ARIMA(1,1,0) ARIMA(2,0,0) with non-zero mean 
+                              1                               1 
+    ARIMA(2,0,1) with zero mean                    ARIMA(2,2,0) 
+                              1                               1 
+range 2023 (data): -0.7072 0.8918  range 2040 (forecast): -1.3568 1.3588 
+mean 2000-2023: 0.1634  mean 2024-2040: 0.1007 
+
+h_i, share with a degree (models on logit h) - models chosen (number of regions):
+
+        ARIMA(0,1,0) with drift                    ARIMA(0,1,0) 
+                            162                              23 
+        ARIMA(0,1,1) with drift         ARIMA(1,1,0) with drift 
+                             23                               8 
+ARIMA(1,0,0) with non-zero mean         ARIMA(2,1,0) with drift 
+                              5                               5 
+                   ARIMA(0,1,2)                    ARIMA(1,1,0) 
+                              2                               2 
+ARIMA(0,0,1) with non-zero mean                    ARIMA(0,1,1) 
+                              1                               1 
+                   ARIMA(0,2,1)         ARIMA(2,1,1) with drift 
+                              1                               1 
+range 2023 (data): 0.126 0.62  range 2040 (forecast): 0.137 0.8607 
+mean 2000-2023: 0.2565  mean 2024-2040: 0.4166 
+
+EU s (logit): ARIMA(1,0,1) with non-zero mean  2023: 0.2455  2040: 0.2411 
+EU share with a degree: 2000 0.189  2023 0.36  2040 0.507 
+EU H, log change 2000-2023: 0.791  2023-2040: 0.344 
+EU n: ARIMA(0,1,0) with drift  2023: -0.00271  2040: -0.00504 

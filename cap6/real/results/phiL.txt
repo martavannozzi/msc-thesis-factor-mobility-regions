@@ -1,0 +1,8 @@
+Check against 2023 with phi_L = 0.02 (runs.R: 0.2), g_A = 0, R2 of the changes 2000-2023
+    case model      r2L   r2K  r2Y
+  common    M0 -0.04704 -1.17 0.58
+  common    M1  0.00061 -1.11 0.57
+  common    M2 -0.05455 -1.13 0.60
+ n_i.s_i    M0 -0.41389 -0.61 0.69
+ n_i.s_i    M1 -0.12008 -0.55 0.69
+ n_i.s_i    M2 -0.42677 -0.57 0.70
