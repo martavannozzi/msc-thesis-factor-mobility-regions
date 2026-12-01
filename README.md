@@ -163,6 +163,14 @@ Marta Vannozzi, *Frictional Factor Mobility and the Regional Distribution of
 Economic Activity*, MSc thesis, University of Pisa, academic year 2025/2026.
 The text is in the ETD archive of the University of Pisa: [link to be added].
 
+## License
+
+The code is under the MIT License, see `LICENSE`.
+
+The licence does not cover the data in `cap6/real/data/`. They belong to their
+sources, listed in the section Data, and can be used again under the conditions
+of those sources.
+
 ## Author
 
 Marta Vannozzi
