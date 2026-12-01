@@ -1,0 +1,66 @@
+draws: s_i range 0.1018977 0.4023725 ; n^L_i range 0.006022897 0.01693406 ; cor(s_i, n^L_i) -0.007367788 ; cor(s_i, log psi_i) 0.01460455 ; cor(n^L_i, log psi_i) -0.07916701 
+
+== Aggregates, factor prices and distribution at T, baseline intensities
+   gA      s_T     s_eq      gL_T     gL_eq      gK_T     gK_eq     YK_T
+ 0.00 0.212145 0.212145 0.0102059 0.0102059 0.0102059 0.0102059 0.165952
+ 0.02 0.212154 0.212154 0.0101591 0.0101591 0.0400098 0.0400098 0.306428
+    YK_eq
+ 0.165952
+ 0.306428
+   gA     err_r  err_wgap  dist_piK  dist_piL sd_log_r_T sd_log_r_eq
+ 0.00 2.798e-05 9.043e-05 6.079e-05 3.511e-05     0.2085      0.2085
+ 0.02 3.565e-08 1.199e-05 8.797e-09 5.119e-09     0.2085      0.2085
+ sd_log_wL_T sd_log_wL_eq
+   1.198e-02      0.01198
+   2.692e-10      0.00000
+(err_r: max |r_i/r_i^EQ - 1|, eq:reqclosed; err_wgap: eq:wLeq in levels, max |phiL (wL_i - beta Y/L) + (n^L_i - g^L)| / max |n^L_i - g^L|; dist: max |log pi(T) - log pi^EQ|)
+g_A > 0: max_i |wL_i/(beta Y/L) - 1| at T 9.004884e-10 
+
+== Distribution: each share at T against the right side of eq:sharesclosed / eq:sharesclosedL, and eq:exist
+   gA   err_shK   err_shL bYL_eq gapmax_eq
+ 0.00 4.330e-05 5.488e-06 0.8475   0.03364
+ 0.02 6.261e-09 1.599e-14    Inf   0.03387
+(eq:exist: beta Y/L = bYL_eq against the largest (n^L_i - g^L)/phiL = gapmax_eq; for g_A > 0 beta Y/L grows without bound)
+
+== The two causes
+slopes of the log shares at T on log(s_i+phiK alpha) and log psi_i; eq:jointK, eq:jointL give 1.970588 , 2.941176 (capital) and 0.9705882 , 2.941176 (labour)
+   gA slope_piK_s slope_piK_psi slope_piL_s slope_piL_psi
+ 0.00       1.970         2.937      0.9699         2.933
+ 0.02       1.971         2.941      0.9706         2.941
+g_A = 0 : gap in logs from eq:jointK, eq:jointL at T, largest 0.03948341 (capital), 0.07994606 (labour) ; regions with n^L_i > g^L: 102 , of which with more labour and capital than there: 102 ; regions with n^L_i < g^L: 123 , of which with less: 122 
+g_A = 0.02 : gap in logs from eq:jointK, eq:jointL at T, largest 8.796669e-09 (capital), 5.118715e-09 (labour) ; regions with n^L_i > g^L: 103 , of which with more labour and capital than there: 98 ; regions with n^L_i < g^L: 122 , of which with less: 86 
+g_A = 0: largest labour share 0.02506225 ; sd log pi^L_i 0.6925635 against 0.6939917 in eq:jointL
+
+== Output per head
+g_A = 0 : sd log y_i at 0 / T: 0.2753189 / 0.3394275 ; beta-convergence slope -0.0001624502 ; cor(log y_i(T), log s_i) 0.3364052 ; cor(log y_i(T), n^L_i) -0.09233426 
+g_A = 0.02 : sd log y_i at 0 / T: 0.2753189 / 0.3402774 ; beta-convergence slope -0.0001589494 ; cor(log y_i(T), log s_i) 0.335723 ; cor(log y_i(T), n^L_i) -0.09518714 
+
+== Uniqueness and speed
+g_A = 0 : 3 other draws, largest gap in logs from the equilibrium shares at T, capital 8.81136e-05 , labour 5.108074e-05 
+g_A = 0.02 : 3 other draws, largest gap in logs from the equilibrium shares at T, capital 1.075944e-08 , labour 6.086864e-09 
+half-lives (each run against its own equilibrium) and effect of the intensities on the destination:
+   gA phiK phiL half_life_piK half_life_piL  dist_piK  dist_piL sd_log_r_T
+ 0.00 0.02  0.2            28            28 6.079e-05 3.511e-05     0.2085
+ 0.00 0.01  0.2            29            28 7.113e-05 4.096e-05     0.2120
+ 0.00 0.05  0.2            27            28 3.810e-05 2.220e-05     0.1987
+ 0.00 0.02  0.1            34            46 1.818e-04 1.260e-04     0.2085
+ 0.00 0.02  0.5            23            15 3.165e-05 1.646e-05     0.2085
+ 0.02 0.02  0.2            24            23 8.797e-09 5.119e-09     0.2085
+ 0.02 0.01  0.2            24            23 1.088e-08 6.135e-09     0.2120
+ 0.02 0.05  0.2            23            23 5.275e-09 3.930e-09     0.1987
+ 0.02 0.02  0.1            28            33 1.466e-08 9.090e-09     0.2085
+ 0.02 0.02  0.5            20            13 5.173e-09 2.851e-09     0.2085
+ sd_log_wL_T sd_log_piL_T
+   1.198e-02       0.6926
+   1.199e-02       0.6937
+   1.197e-02       0.6895
+   2.405e-02       0.6919
+   4.782e-03       0.6933
+   2.692e-10       0.6940
+   2.692e-10       0.6951
+   2.690e-10       0.6909
+   5.383e-10       0.6940
+   1.077e-10       0.6940
+Moran I of log pi^K_i / log pi^L_i on the grid (grid.R), t = 0 : -0.03897005 / -0.01619577 
+Moran I of log pi^K_i / log pi^L_i on the grid (grid.R), T, g_A = 0    : -0.02947283 / -0.005992944 
+Moran I of log pi^K_i / log pi^L_i on the grid (grid.R), T, g_A = 0.02 : -0.02961597 / -0.006062745 

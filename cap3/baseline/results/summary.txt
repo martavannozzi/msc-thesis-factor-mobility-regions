@@ -1,0 +1,41 @@
+baseline: s = 0.2 , n = 0.01 , g_A = 0.02 (g_BGP = 0.02985 ), delta = 0.025 , phi_K = 0.02 , phi_L = 0.2 , N = 225 , T = 600 
+
+      var   mean_0    mean_T sd_log_0  sd_log_T
+1  y_detr 0.500302 8.644e-01   0.2753 3.185e-01
+2       r 0.345561 1.070e-01   0.3552 4.645e-10
+3 wL_detr 0.361471 6.205e-01   0.3834 1.727e-15
+4       P 2.111546 8.519e+02   0.2792 4.417e-01
+5     piK 0.004444 4.444e-03   0.4148 6.583e-01
+6     piL 0.004444 4.444e-03   0.3836 6.583e-01
+
+bilateral flows (eq:kdot, eq:ldot) = collapsed flows (eq:kagg, eq:lagg) at t=0 : OK to 1e-10
+g^K at 0 / T      vs  g_BGP + n           (eq:E3)        : 0.1637298 / 0.03985075 vs 0.03985075 ; first t with |g^K - (g_BGP+n)| < 1e-3: 90 
+r_i(0) range / wL_i(0)/(beta Y/L) range / pi^K_i(0) N range     : 0.09392311 0.861739 / 0.3342015 3.253886 / 0.2761364 3.359998 
+Y/K at T          vs  (delta+g_BGP+n)/s   (eq:YKeq)      : 0.3242537 vs 0.3242537 
+max |r_i(T)/r* - 1|,  r* = alpha(delta+g_BGP+n)/s (eq:reqclosed) : 4.539527e-09 
+r* = alpha(delta+g_BGP+n)/s = 0.1070037 ; regions whose r_i(t) dips >1% below r* (undershoot): 36 of 225 ; largest dip: -0.1466901 ; t of the dip in 37 70 
+max |wL_i(T)/(beta Y/L) - 1|                     (eq:bgplab)   : 7.105427e-15 
+max |log pi^K_i(T) - log pi^K_i*|                (eq:jointK)   : 3.883592e-09 
+max |log pi^L_i(T) - log pi^L_i*|                (eq:jointL)   : 1.912817e-09 
+slope log pi^K_i(T) on log psi_i, theory 1/(1-a-b) = 2.941176 : 2.941176 
+slope log pi^L_i(T) on log psi_i, theory 1/(1-a-b) = 2.941176 : 2.941176 
+beta-convergence slope of Y_i/P_i                              : -0.0001502778 
+sd(log Y_i/P_i) at 0 / T                                       : 0.2753189 / 0.3184891 
+min sd(log Y_i/P_i) and its t                                  : 0.2560356 at t = 13 
+y_i = (wL_i/beta)(L_i/P_i) (eq:prices): max rel err             : 4.440892e-16 
+sd(log L_i/P_i) at 0 / t of min / T                            : 0.2805709 / 0.1970895 / 0.3184891 
+cor(log wL_i, log L_i/P_i) at 0 ; cor(log L_i/P_i(T), log psi_i): -0.6968911 ; 0.8100199 
+half-life of max |log pi^K_i - log pi^K_i*|, baseline          : 19 
+half-life of max |log pi^L_i - log pi^L_i*|, baseline          : 21 
+uniqueness: max |log pi^K_i(T) - log pi^K_i*| over 3 other draws: 5.865003e-09 
+
+mobility intensities (half-lives in units of t):
+ param value half_life_piK half_life_piL max_dist_piK_T
+ phi_K  0.01            19            21      5.345e-09
+ phi_K  0.02            19            21      3.884e-09
+ phi_K  0.05            18            20      1.489e-09
+ phi_L  0.10            22            30      5.532e-09
+ phi_L  0.20            19            21      3.884e-09
+ phi_L  0.50            16            12      2.984e-09
+Moran I of log pi^K_i / log pi^L_i on the grid (grid.R), t = 0 : -0.03897005 / -0.01619577 
+Moran I of log pi^K_i / log pi^L_i on the grid (grid.R), T     : 0.0264569 / 0.0264569 
