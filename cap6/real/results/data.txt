@@ -1,0 +1,43 @@
+ARDECO 2024, EU27 NUTS 2 (NUTS 2024) without outermost regions, Ceuta and Melilla: 234 regions, 2000 - 2023 
+Education share filled in 42 regions, 413 region-years of 5616 
+Queen: regions without neighbours: 11 
+
+Cobb-Douglas, log(Y/H) on log(K/H), log(L/H), SE clustered by region:
+                       spec  alpha se_alpha  beta se_beta gamma    r2 nobs
+                       year 0.3165   0.0311 0.321  0.0318 0.362 0.665 5616
+                    country 0.0709   0.0254 0.409  0.0355 0.520 0.859 5616
+                     region 0.4283   0.0521 0.415  0.0445 0.157 0.957 5616
+    year, alpha from shares 0.3860       NA 0.295  0.0299 0.319 0.377 5616
+ country, alpha from shares 0.3860       NA 0.255  0.0416 0.359 0.602 5616
+  region, alpha from shares 0.3860       NA 0.443  0.0284 0.171 0.923 5616
+
+alpha from the labour share (1 - adjusted labour share, EU, 2000-2023): 0.386 ; by year: range 0.371 0.402 
+Main: alpha 0.386  beta 0.255  gamma 0.359 
+delta (CFC / K, EU, 2000-2023): 0.0576  by year: range 0.0528 0.0618 
+s_i: median 0.247  range 0.151 0.442 ; EU (sum I / sum Y): 0.239 
+n_i (per thousand): median -1  range -12 9 ; EU (sum N / sum P): -0.46 
+
+Moran's I and p-value, means over 2000-2023 (y2019: 2019 alone):
+ var stat     knn5    queen    y2019    within r2_country
+   A    I 3.63e-01 3.94e-01 3.96e-01  5.45e-02      0.423
+   A    p 7.68e-22 6.20e-17 1.38e-25  1.42e-04      0.423
+   s    I 1.83e-01 2.27e-01 3.44e-01 -8.84e-02      0.348
+   s    p 5.06e-07 6.53e-07 3.54e-21  7.32e-01      0.348
+   n    I 4.59e-01 5.04e-01 4.39e-01  1.12e-01      0.545
+   n    p 1.35e-33 2.27e-26 6.43e-31  4.65e-08      0.545
+   K    I 2.86e-01 3.38e-01 2.64e-01 -4.37e-02      0.406
+   K    p 2.49e-14 5.96e-13 1.70e-12  2.39e-01      0.406
+   L    I 1.99e-01 1.50e-01 2.09e-01 -2.87e-02      0.296
+   L    p 6.78e-08 6.72e-04 1.55e-08  1.24e-01      0.296
+
+Within countries, expected I without pattern: -0.068 
+
+Moran's I with the 3, 8 and 10 nearest neighbours:
+     k3    k8   k10
+A 0.403 0.352 0.295
+s 0.191 0.176 0.166
+n 0.495 0.399 0.361
+K 0.285 0.250 0.244
+L 0.179 0.146 0.119
+
+Correlation of log K_i and log L_i (means): 0.76 

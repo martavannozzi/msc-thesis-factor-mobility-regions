@@ -1,0 +1,7 @@
+Regions: 234 ; pairs: 27261 
+Km between centroids: min 2.5  median 1066  max 3870 
+Closest region, km: median 92  max 646 ( CY00 )
+Pairs within 100 km: 201 ; regions with one: 129 
+Tuscany (ITI1) - Lombardy (ITC4): 264 km, d = 2.64 
+d_ij: median 10.7  max 38.7 
+mu = 2: pairs with d^-2 below 1/10: 0.921 ; below 1/100: 0.539 ; closest region, median d^-2 1 
