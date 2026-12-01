@@ -1,0 +1,56 @@
+1. Permutation test, 9999 permutations (p, I):
+  A 1e-04 0.363 
+  s 1e-04 0.183 
+  n 1e-04 0.459 
+  K 1e-04 0.286 
+  L 1e-04 0.199 
+  2000 L 1e-04 
+  2000 K 1e-04 
+  2000 y 1e-04 
+  2023 L 1e-04 
+  2023 K 1e-04 
+  2023 y 1e-04 
+4. Moran's I of fundamentals with other neighbours:
+  A 0.4 0.36 0.35 0.3  queen 0.39  max p 7.2e-17 
+  s 0.19 0.18 0.18 0.17  queen 0.23  max p 3.5e-05 
+  n 0.5 0.46 0.4 0.36  queen 0.5  max p 1.9e-24 
+  K 0.28 0.29 0.25 0.24  queen 0.34  max p 2.3e-09 
+  L 0.18 0.2 0.15 0.12  queen 0.15  max p 1e-04 
+2. Bootstrap SE of data Moran's I by number of blocks (L00 K00 y00 L23 K23 y23):
+  G 20 : se 0.077 0.086 0.077 0.077 0.082 0.069  | data change K, y 95%: -0.14 0.012 -0.317 0.037 
+  G 40 : se 0.084 0.082 0.061 0.083 0.083 0.105  | data change K, y 95%: -0.117 0.009 -0.378 0.034 
+  G 80 : se 0.084 0.081 0.052 0.086 0.082 0.101  | data change K, y 95%: -0.142 0.012 -0.391 0.001 
+3. Percentile vs basic 95% interval (basic = 2*estimate - quantiles):
+  common M0 L 2040-2000        est  0.018  pct [-0.110, 0.175] no   basic [-0.139, 0.145] no   mean draws  0.040
+  common M0 K 2040-2000        est -0.099  pct [-0.230, 0.100] no   basic [-0.299, 0.032] no   mean draws -0.081
+  common M0 y 2040-2000        est -0.383  pct [-0.669,-0.078] sig  basic [-0.688,-0.097] sig  mean draws -0.399
+  common M1 L 2040-2000        est -0.018  pct [-0.046,-0.005] sig  basic [-0.031, 0.010] no   mean draws -0.020
+  common M1 K 2040-2000        est -0.107  pct [-0.235, 0.088] no   basic [-0.302, 0.021] no   mean draws -0.091
+  common M1 y 2040-2000        est -0.434  pct [-0.674,-0.132] sig  basic [-0.737,-0.195] sig  mean draws -0.427
+  common M2 L 2040-2000        est  0.044  pct [-0.098, 0.195] no   basic [-0.107, 0.186] no   mean draws  0.057
+  common M2 K 2040-2000        est -0.093  pct [-0.218, 0.102] no   basic [-0.287, 0.032] no   mean draws -0.077
+  common M2 y 2040-2000        est -0.284  pct [-0.613, 0.011] no   basic [-0.580, 0.044] no   mean draws -0.350
+  common M1 -M0 L 2040         est -0.036  pct [-0.192, 0.081] no   basic [-0.153, 0.120] no   mean draws -0.061
+  common M1 -M0 y 2040         est -0.051  pct [-0.138, 0.046] no   basic [-0.148, 0.036] no   mean draws -0.029
+  common M2 -M0 L 2040         est  0.026  pct [-0.027, 0.050] no   basic [ 0.003, 0.079] sig  mean draws  0.017
+  common M2 -M0 y 2040         est  0.099  pct [-0.053, 0.175] no   basic [ 0.023, 0.251] sig  mean draws  0.049
+  n_i.s_i M0 L 2040-2000       est  0.025  pct [-0.109, 0.200] no   basic [-0.149, 0.160] no   mean draws  0.052
+  n_i.s_i M0 K 2040-2000       est -0.087  pct [-0.222, 0.125] no   basic [-0.298, 0.049] no   mean draws -0.055
+  n_i.s_i M0 y 2040-2000       est -0.346  pct [-0.658,-0.059] sig  basic [-0.633,-0.034] sig  mean draws -0.371
+  n_i.s_i M1 L 2040-2000       est -0.029  pct [-0.084, 0.015] no   basic [-0.073, 0.026] no   mean draws -0.032
+  n_i.s_i M1 K 2040-2000       est -0.096  pct [-0.244, 0.121] no   basic [-0.313, 0.052] no   mean draws -0.066
+  n_i.s_i M1 y 2040-2000       est -0.409  pct [-0.664,-0.105] sig  basic [-0.713,-0.154] sig  mean draws -0.404
+  n_i.s_i M2 L 2040-2000       est  0.053  pct [-0.096, 0.216] no   basic [-0.111, 0.202] no   mean draws  0.067
+  n_i.s_i M2 K 2040-2000       est -0.080  pct [-0.211, 0.124] no   basic [-0.284, 0.051] no   mean draws -0.051
+  n_i.s_i M2 y 2040-2000       est -0.252  pct [-0.614, 0.019] no   basic [-0.522, 0.111] no   mean draws -0.329
+  n_i.s_i M1 -M0 L 2040        est -0.054  pct [-0.201, 0.043] no   basic [-0.152, 0.093] no   mean draws -0.084
+  n_i.s_i M1 -M0 y 2040        est -0.063  pct [-0.146, 0.044] no   basic [-0.170, 0.020] no   mean draws -0.033
+  n_i.s_i M2 -M0 L 2040        est  0.027  pct [-0.030, 0.048] no   basic [ 0.007, 0.085] sig  mean draws  0.015
+  n_i.s_i M2 -M0 y 2040        est  0.094  pct [-0.058, 0.169] no   basic [ 0.019, 0.246] sig  mean draws  0.042
+  data K 2023-2000             est -0.067  pct [-0.118, 0.012] no   basic [-0.146,-0.016] sig  mean draws -0.053
+  data y 2023-2000             est -0.217  pct [-0.394, 0.040] no   basic [-0.473,-0.039] sig  mean draws -0.170
+5. Ljung-Box (lag 5) on the ARIMA residuals: series with p < 0.05
+  s 8 of 234 
+  n 2 of 234 
+  A 6 of 234 
+  h 16 of 234 
