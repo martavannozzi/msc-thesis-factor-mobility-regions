@@ -1,0 +1,5 @@
+regions N: 225   pairs: 25200 
+distance: min 1  max 19.8  mean 7.84  median 7.81 
+pairs at distance 1: 420  share 0.0167 
+mu = 1 : mean d^-mu 0.1825  | share of pairs where less than 50% arrives 0.952  less than 10% 0.292  less than 1% 0  | d_max^-mu 0.0505 
+mu = 2 : mean d^-mu 0.0581  | share of pairs where less than 50% arrives 0.983  less than 10% 0.896  less than 1% 0.292  | d_max^-mu 0.00255 
