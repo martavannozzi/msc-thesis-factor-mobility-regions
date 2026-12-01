@@ -1,0 +1,53 @@
+saving and birth rates together (Chapter 3 draws): s_i in 0.1019 0.4024 , n_i in 0.006 0.0169 , cor(s_i, n_i) -0.007 , g_A = 0 , mu_L = mu_K = 2 (and 1), N = 225 
+existence condition eq:dexist, phi_K alpha (s_max - s_min) < s_min s_max : 0.00198 < 0.041 
+M0 against the equilibrium of Chapter 3, max |log| at T, capital / labour : 6.08e-05 / 3.51e-05 
+M1 at T = 600 (not used, it has not settled): largest change over the last 50 periods 0.123 
+
+summary table (M1 at T = 3000, the others at T = 600):
+ model T_end settle_last50 max_gapK median_gapK max_gapL median_gapL cor_gapK_s
+    M0   600      8.38e-05     0.00       0.000    0.000     0.00000         NA
+    M1  3000      6.40e-03     1.69       0.272    3.178     0.61665     0.0644
+    M2   600      4.08e-03     0.06       0.007    0.127     0.00795     0.7520
+ cor_gapL_n  moranK   moranL level  e_min lossL_rate lossK_rate half_life_piL
+         NA -0.0295 -0.00599  1.00 1.0000    0.00000   0.000000            28
+     0.6360  0.0768  0.31529  1.00 1.0000    0.00000   0.000000           207
+    -0.0813 -0.0297 -0.00508  7.73 0.0143    0.00277   0.000105            42
+
+what drives the gaps from M0: t statistics of log own s, own n, neighbours' s, neighbours' n
+ model   share t_own_s t_own_n t_nb_s t_nb_n     r2
+    M1 capital   1.238   12.40  1.655   4.27 0.4578
+    M2 capital  16.933   -0.65  0.446   1.36 0.5699
+    M1  labour   0.707   12.38  1.655   4.27 0.4555
+    M2  labour   4.066   -1.38  0.938   1.63 0.0906
+
+exponent 1, T = 600:
+ model settle_last50 max_gapK max_gapL level_T
+    M1       0.00941   0.2972   0.5957    1.00
+    M2       0.00239   0.0438   0.0521    3.75
+history, (H/L^eff)/(H/L) at T for 4 starts, M2 : 7.7337 7.4009 7.3755 7.7065 
+H/L of the 4 starts : 1.035 1.003 0.965 0.982 
+M2 up to T = 3000, t : 0 600 1000 2000 3000 
+  (H/L^eff)/(H/L) : 1 7.734 12.28 26.069 43.477 
+  min e_i : 1 0.0143 0.0063 0.00236 0.00131 
+  largest change of the shares over 50 periods : 0.00408 0.004 0.00151 0.000835 
+  e_i at T = 3000 against eq:edot = 0, max |log| : 23.1 
+uniqueness, M2: largest gap in logs of the shares at T of the 3 other starts from the first, capital / labour : 0.00518 / 0.0106 
+
+---- g_A = 0.02, T = 250  (shares compared with those of Chapter 3 with g_A > 0) ----
+ model settle_last50 dist_piK_T dist_piL_T level_T level_change_last50
+    M0       0.00334    0.00078   0.000409    1.00                0.00
+    M1       0.03857    0.05622   0.026411    1.00                0.00
+    M2       0.00550    0.05139   0.024666    5.04                0.11
+
+M1 at T = 3000, Moran I of log pi^L_i: these n_i with common s 0.324 ; these n_i with s_i 0.315 ; Moran I of log n_i 0.023 
+M1 at T = 3000 against M0, these n_i with common s: largest gap of the labour shares 3.189 , median 0.598 ; with s_i: 3.178 , 0.617 
+
+---- output per head y_i = Y_i/(L_i + H_i), g_A = 0, each model at its last date ----
+ model T_end sd_log_y_0 sd_log_y_T moran_y moran_w moran_LP cor_w_LP
+    M0   600      0.275      0.339  0.0123  0.0191   0.0145   0.0573
+    M1  3000      0.275      0.395  0.0520  0.5675   0.3411  -0.7217
+    M2   600      0.275      0.497  0.0483  0.0580   0.0486  -0.6102
+ y_agg_rel_M0 max_gap_y median_gap_y cor_gap_y_e
+        1.000      0.00       0.0000          NA
+        0.862      0.83       0.0907          NA
+        0.375      2.49       0.7572       0.887
